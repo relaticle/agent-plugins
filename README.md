@@ -6,7 +6,7 @@ Every plugin here points at the hosted MCP server, `https://mcp.relaticle.com`, 
 
 ## Claude
 
-Install Relaticle from your organization's plugin library or the Claude directory. The plugin adds one remote MCP server, `https://mcp.relaticle.com`, to Claude. Claude asks you to sign in to Relaticle the first time it connects.
+The Claude plugin lives in the [claude](claude) folder. Install Relaticle from your organization's plugin library or the Claude directory. The plugin adds one remote MCP server, `https://mcp.relaticle.com`, to Claude. Claude asks you to sign in to Relaticle the first time it connects.
 
 In Claude Code:
 
