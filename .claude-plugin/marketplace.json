@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "relaticle",
-      "source": "./",
+      "source": "./claude",
       "description": "Open-source CRM your AI agents can read and update: companies, people, opportunities, tasks, notes and custom fields."
     }
   ]
