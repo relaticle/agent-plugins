@@ -1,7 +1,7 @@
 {
   "name": "relaticle",
   "displayName": "Relaticle",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Open-source CRM your AI agents can read and update: companies, people, opportunities, tasks, notes and custom fields.",
   "author": {
     "name": "Relaticle",
@@ -18,5 +18,5 @@
     "tasks",
     "notes"
   ],
-  "logo": "assets/logo.png"
+  "logo": "https://raw.githubusercontent.com/relaticle/agent-plugins/9883a1ada9e1213fac30252e791c30a7bf5985cb/assets/logo.png"
 }
