@@ -34,6 +34,18 @@ Install Relaticle from the Cursor Marketplace, or add this to `.cursor/mcp.json`
 gemini extensions install https://github.com/relaticle/agent-plugins
 ```
 
+## Example prompts
+
+Once Relaticle is connected, try these. Swap in the names of your own companies and people.
+
+- "Give me an overview of my CRM"
+- "List all my companies"
+- "Show me the people at Acme Corp"
+- "Create a new company called Acme Corp"
+- "Create a task to follow up with John next week"
+
+Changes apply directly. Relaticle has no review step for an MCP client. Rely on your assistant's own confirmation prompts.
+
 ## Claude's sales plugin on Relaticle
 
 Anthropic publishes an open-source [sales plugin](https://github.com/anthropics/knowledge-work-plugins/tree/main/sales) for Claude. Its skills prepare calls, review deals and pipeline, write forecasts and account plans, and log follow-ups. Its connector notes say any MCP server in the CRM category works.
@@ -87,8 +99,28 @@ The plugins contain no code. They only point your client at the Relaticle MCP se
 
 Every self-hosted instance serves its own MCP endpoint at `https://<your-domain>/mcp`. Replace the URL above with yours.
 
+## Troubleshooting
+
+A connection is one of two kinds. Claude signs in on Relaticle's consent screen. A client set up with a personal access token sends that token instead.
+
+| What you see | What to do |
+|---|---|
+| Your assistant finds no records | Check that the workspace you connected holds records. Each connection reaches one workspace. |
+| You signed in and connected the wrong workspace | In Relaticle, open Access Tokens from your avatar menu and revoke the connection under AI Connectors. Then connect again and pick the right workspace. |
+| You can't pick a workspace on the consent screen | Relaticle paused that workspace. Subscribe the workspace, then pick it. |
+| With a token: `{"message":"Unauthenticated."}` or a 401 error | The token is wrong, expired or deleted. Create a new one under Access Tokens and update your client. |
+| With a token: `Invalid ability provided.` | The token lacks the permission the tool needs. Open Access Tokens, click Edit Permissions on the token's row, and tick the missing one, such as Delete for a delete tool. |
+| A custom attribute is missing | Custom attributes belong to one workspace. Check that it exists under Workspace Settings, Custom attributes. Then ask your assistant to read the schema for that record type. |
+
+The [MCP reference](https://relaticle.com/developers/mcp/reference) lists every tool and its limits.
+
+## Support
+
+Email [hello@relaticle.com](mailto:hello@relaticle.com) or use the [contact form](https://relaticle.com/contact). For a problem with these plugin files, open an issue in this repository. Report a security problem to [security@relaticle.com](mailto:security@relaticle.com), not in a public issue.
+
 ## Links
 
 - MCP guide: https://relaticle.com/developers/mcp
 - Source code: https://github.com/relaticle/relaticle
+- Terms of service: https://relaticle.com/terms-of-service
 - Relaticle Cloud has a 14-day free trial. Self-hosting is free under AGPL-3.0.
