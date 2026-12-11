@@ -1,6 +1,6 @@
 # Relaticle agent plugins
 
-Connect Claude, Cursor and Gemini CLI to [Relaticle](https://relaticle.com), the open-source CRM your AI agents can read and update: companies, people, opportunities, tasks, notes and custom fields.
+Connect Claude, Cursor and Gemini CLI to [Relaticle](https://relaticle.com), the open-source CRM your AI agents can read and update: companies, people, opportunities, tasks, notes and custom attributes.
 
 Every plugin here points at the hosted MCP server, `https://mcp.relaticle.com`, which uses OAuth sign-in. Each connection is scoped to one Relaticle workspace.
 
