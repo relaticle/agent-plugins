@@ -9,7 +9,7 @@
     {
       "name": "relaticle",
       "source": "./claude",
-      "description": "Open-source CRM your AI agents can read and update: companies, people, opportunities, tasks, notes and custom fields."
+      "description": "Open-source CRM your AI agents can read and update: companies, people, opportunities, tasks, notes and custom attributes."
     }
   ]
 }

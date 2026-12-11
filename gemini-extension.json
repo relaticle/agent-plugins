@@ -1,7 +1,7 @@
 {
   "name": "relaticle",
-  "version": "1.0.3",
-  "description": "Open-source CRM your AI agents can read and update: companies, people, opportunities, tasks, notes and custom fields.",
+  "version": "1.0.4",
+  "description": "Open-source CRM your AI agents can read and update: companies, people, opportunities, tasks, notes and custom attributes.",
   "mcpServers": {
     "relaticle": {
       "httpUrl": "https://mcp.relaticle.com"
